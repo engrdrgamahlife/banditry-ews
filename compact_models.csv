@@ -1,0 +1,8 @@
+Model,Depth,Trees,Validation deviance,Validation vs best (%),Test deviance,Deviance vs best (%),Cortex-M4 flash (KB),Cortex-M4 stack (B),C latency per LGA (us),Max |float32 C - Python|
+XGBoost,2,50,0.184,42.6,0.192,19.8,4.9,152,0.03,5.7e-07
+XGBoost,3,25,0.226,75.5,0.231,43.5,4.7,48,0.02,9.9e-08
+XGBoost,3,50,0.182,41.3,0.192,19.4,10.5,152,0.06,5.7e-07
+XGBoost,3,100,0.139,7.5,0.164,2.3,21.7,360,0.13,1.4e-06
+XGBoost,3,200,0.129,0.3,0.161,0.0,45.3,768,0.51,3.1e-06
+XGBoost,3,333,0.129,0.0,0.161,0.5,73.3,1312,1.38,3.7e-06
+Hurdle GLM,n/a,n/a,0.136,5.4,0.165,2.7,0.7,64,0.22,6.8e-07

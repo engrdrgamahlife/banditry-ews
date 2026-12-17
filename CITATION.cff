@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "banditry-ews: explainable edge-AI early warning of rural banditry in Nigeria (code and results)"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Gbaden
+    given-names: Amah Gideon
+    affiliation: "Federal University of Applied Sciences Kachia, Kaduna State, Nigeria"
+    orcid: "https://orcid.org/0009-0003-8405-9906"
+  - family-names: Iliamngee
+    given-names: Deborah
+    affiliation: "Joseph Sarwuan Tarka University, Makurdi, Nigeria"
+  - family-names: Joshua
+    given-names: John
+    affiliation: "Federal University of Applied Sciences Kachia, Kaduna State, Nigeria"
+# After archiving on Zenodo, add:  doi: 10.5281/zenodo.XXXXXXX

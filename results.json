@@ -1,0 +1,1012 @@
+{
+ "values": {
+  "N_RAW": "37,764",
+  "N_PERIOD": "37,750",
+  "N_BANDITRY": "2,916",
+  "N_CANDIDATE": "4,036",
+  "N_JIHADIST_REMOVED": "73",
+  "N_SECURITY_REMOVED": "1,007",
+  "N_PRE_MATCH": "2,956",
+  "N_UNMATCHED": "40",
+  "PCT_UNMATCHED": "1.4",
+  "LGA_MATCH_PCT": "99.7",
+  "N_FUZZY": "33",
+  "LABEL_PRECISION": "88.0%",
+  "LABEL_SENTENCE": "Of 200 randomly drawn retained incidents, 88.0% (95% Wilson interval 82.8% to 91.8%) were confirmed as banditry, while 29.0% of 100 excluded near-misses were in fact bandit-initiated and had been removed in error. Two coders labelled 299 incidents independently; they agreed on 86.3% (Cohen's kappa 0.71), and disagreements were settled by discussion before the figures above were computed.",
+  "EVENTS_FIRST_YEAR": "30",
+  "PEAK_YEAR": "2021",
+  "PEAK_COUNT": "451",
+  "FATALITIES_TOTAL": "20,969",
+  "PCT_NW": "63.4",
+  "N_LGA_ANY": "322",
+  "TOP_STATES": "Kaduna (689), Zamfara (434), Katsina (408), Niger (272), Sokoto (201)",
+  "N_FEATURES": "20",
+  "N_PANEL": "119,970",
+  "ZERO_SHARE": "98.1",
+  "MEAN_Y": "0.024",
+  "VAR_Y": "0.04",
+  "MORAN_I": "0.753",
+  "MORAN_P": "\u2264 0.001",
+  "N_HH": "128",
+  "HH_STATES": "Katsina (18), Kaduna (16), Niger (15), Zamfara (14), Sokoto (11), Plateau (10)",
+  "SEASON_PEAK": "June and January",
+  "SEASON_LOW": "October and September",
+  "DRY_WET_RATIO": "0.94",
+  "LB_Q": "937.2",
+  "LB_P": "< 0.001",
+  "K_BEST": "2",
+  "SIL_BEST": "0.59",
+  "JACCARD_MIN": "0.94",
+  "HIGH_TIER_STATES": "Bauchi, Benue, Federal Capital Territory, Kaduna, Kano, Katsina, Kebbi, Kogi, Kwara, Nasarawa, Niger, Plateau, Sokoto, Taraba, Zamfara",
+  "NB_ALPHA": "1.27",
+  "N_TEST": "17,802",
+  "VAR_TEST": "0.059",
+  "XGB_MAE": "0.058",
+  "XGB_RMSE": "0.225",
+  "XGB_DEV": "0.162",
+  "XGB_R2": "0.149",
+  "BEST_BASE": "historical mean",
+  "BEST_BASE_MAE": "0.052",
+  "MAE_GAIN_PCT": "-12.5",
+  "MAE_DIFF_CI": "0.005 to 0.008",
+  "XGB_CV_DEV": "0.157 \u00b1 0.027",
+  "BEST_BASE_DEV_NAME": "historical mean",
+  "BEST_BASE_DEV": "0.288",
+  "DEV_GAIN_PCT": "43.9",
+  "DEV_DIFF_CI": "-0.203 to -0.069",
+  "ZERO_MAE": "0.038",
+  "TEST_MEDIAN": "0",
+  "BEST_STAT": "Hurdle (logit + Poisson)",
+  "BEST_STAT_DEV": "0.165",
+  "STAT_DIFF_CI": "-0.007 to 0.001",
+  "STAT_GAIN_PCT": "1.9",
+  "STAT_SENTENCE": "The best statistical count model, the hurdle model, came close (deviance 0.165), and the interval for its difference from XGBoost (-0.007 to 0.001) includes zero, so the two are not clearly different.",
+  "MODEL_SENTENCE": "On Poisson deviance, the scoring rule suited to count forecasts, XGBoost scored 0.162 against 0.288 for the best baseline, the historical mean, a reduction of 43.9% (95% cluster-bootstrap interval for the difference -0.203 to -0.069). On MAE the ranking reverses: the historical mean scored 0.052 against 0.058 for XGBoost (95% interval for the difference 0.005 to 0.008). This is expected for such sparse counts. The median LGA-month count is 0, so MAE rewards forecasts close to zero: a forecast of zero for every LGA-month would score an MAE of 0.038, better than every model in Table 5, while giving no warning at all.",
+  "BEST_MODEL": "XGBoost",
+  "CV_SENTENCE": "This is close to the test value, so the model does not appear to have overfitted the training years.",
+  "XGB_PARAMS": "max_depth = 3, min_child_weight = 5, trees = 333",
+  "P_AT_K": "0.73",
+  "PAI_K": "4.5",
+  "HIT_K": "65.5",
+  "SPEARMAN_LGA": "0.57",
+  "P_AT_K_BASE": "0.53",
+  "PAI_K_BASE": "3.6",
+  "TOP_K": "50",
+  "NOCOORD_PCT": "-0.4",
+  "NOCOORD_DEV": "0.161",
+  "NOCOORD_HIT_K": "66.5",
+  "ABL_TOP": "temporal",
+  "ABL_TOP_PCT": "11.8",
+  "ABL_SECOND": "spatial",
+  "ABL_SECOND_PCT": "3.0",
+  "SHAP_TOP1": "hist_mean",
+  "SHAP_TOP2": "lat",
+  "SHAP_TOP3": "state_roll3_excl",
+  "SHAP_TOP1_LABEL": "the LGA's long-run monthly average (hist_mean)",
+  "SHAP_TOP2_LABEL": "latitude (lat)",
+  "SHAP_TOP3_LABEL": "recent activity elsewhere in the state (state_roll3_excl)",
+  "NOCOORD_TOP3": "the LGA's long-run monthly average (hist_mean), recent activity elsewhere in the state (state_roll3_excl), LGA area (log_area)",
+  "SHAP_TOP_STATIC": "latitude (lat)",
+  "DRY_EFFECT_PCT": "0",
+  "SHAP_SHARE_TEMPORAL": "36",
+  "SHAP_SHARE_SPATIAL": "24",
+  "SHAP_SHARE_SEASONAL": "3",
+  "SHAP_SHARE_STATIC": "37",
+  "SIGNAL_SENTENCE": "The largest share of the forecasting signal comes from fixed features of the LGA such as its size and location, which accounts for 37% of the total absolute SHAP attribution; the temporal, spatial, seasonal and static groups contribute 36%, 24%, 3% and 37% respectively.",
+  "SHAP_RANK_DRY": "19",
+  "BORDER_SHAP_NEAR": "-0.113",
+  "BORDER_SHAP_FAR": "-0.028",
+  "SHAP_STABILITY": "0.96",
+  "N_CRIT": "38",
+  "N_HIGH": "78",
+  "N_MON": "116",
+  "CRIT_SHARE_EVENTS": "54.5",
+  "CRIT_SHARE_AREA": "11.7",
+  "TOP5_LGAS": "Maru (Zamfara), Kachia (Kaduna), Sabon Birni (Sokoto), Birnin-Gwari (Kaduna) and Isa (Sokoto)",
+  "CRIT_STATES": "Zamfara (11), Kaduna (7), Katsina (6), Sokoto (4), Niger (4), Kogi (2), Federal Capital Territory (1), Kwara (1), Kebbi (1), Plateau (1)",
+  "EW_BASE_RATE": "2.9",
+  "EW_CUT": "0.20",
+  "EW_PREC": "0.31",
+  "EW_REC": "0.40",
+  "EW_F1": "0.35",
+  "EW_AP": "0.28",
+  "EW_BRIER": "0.024",
+  "EW_ECE": "0.003",
+  "EW_CAL_TOP": "0.52",
+  "EW_CAL_TOP_P": "0.57",
+  "EW_CAL_TOP_N": "71",
+  "EW_MEAN_P": "2.9",
+  "EW_FALSE_ALARM": "69",
+  "EW_MISS": "60",
+  "EW_LIFT": "9.6",
+  "EW_AP_SNAIVE": "0.07",
+  "EW_AP_PERS": "0.13",
+  "EW_PREC_SN": "0.22",
+  "EW_REC_SN": "0.20",
+  "EW_F1_SN": "0.21",
+  "EW_PREC_PERS": "0.29",
+  "EW_REC_PERS": "0.29",
+  "NW_XGB_MAE": "0.139",
+  "NW_BASE_MAE": "0.126",
+  "CONCLUSION_SENTENCE": "XGBoost reduced Poisson deviance by 43.9% relative to the best simple baseline, its top 50 LGAs captured 65.5% of incidents (PAI 4.5), and its surge alerts reached an average precision of 0.28 against a base rate of 2.9%",
+  "RUN_DATE": "2026-12-17",
+  "TEST_Y1": "2025",
+  "TEST_Y2": "2026",
+  "VALID_Y": "2024",
+  "TRAIN_END_Y": "2023",
+  "DATA_END": "November 2026",
+  "LAST_YEAR": "2026",
+  "CV_FIRST": "2021",
+  "CV_LAST": "2024",
+  "BT_YEAR": "2025",
+  "OUT_YEAR": "2027",
+  "BT_DATA_TO": "November 2024",
+  "OUT_DATA_TO": "November 2026",
+  "OUT_GAP": "1",
+  "TUNE_YEAR": "2024",
+  "OUT_TREES": "221",
+  "BT_DEV": "0.846",
+  "BT_DEV_PERS": "4.393",
+  "BT_DEV_LR": "1.939",
+  "BT_DEV_GAIN": "56.4",
+  "BT_SPEARMAN": "0.56",
+  "BT_SPEARMAN_PERS": "0.53",
+  "BT_HIT": "52.4",
+  "BT_HIT_PERS": "47.0",
+  "BT_PAI": "3.9",
+  "BT_PRED_TOTAL": "332",
+  "BT_OBS_TOTAL": "338",
+  "ROLL_FIRST": "2019",
+  "ROLL_LAST": "2025",
+  "ROLL_N": "7",
+  "ROLL_WINS": "7",
+  "ROLL_WIN_PHRASE": "every one of the 7 years",
+  "ROLL_DEV": "0.840",
+  "ROLL_DEV_LR": "1.972",
+  "ROLL_DEV_PERS": "3.595",
+  "ROLL_COVER80": "95.1",
+  "ROLL_COVER_MIN": "91.6",
+  "ROLL_COVER_MAX": "97.4",
+  "ROLL_COVER_FIRST": "2021",
+  "ROLL_SPEAR": "0.50",
+  "ROLL_HIT": "59.5",
+  "ROLL_TOT_ERR": "34.3",
+  "NB_K": "0.87",
+  "BT_COVER80": "96.3",
+  "OUT_TOTAL": "355",
+  "OUT_TOTAL_LO": "309",
+  "OUT_TOTAL_HI": "901",
+  "ROLL_RATIO_MIN": "0.65",
+  "ROLL_RATIO_MAX": "2.78",
+  "OUT_LAST_OBS": "372",
+  "OUT_LAST_LABEL": "December 2025 to November 2026",
+  "OUT_N_LIKELY": "92",
+  "OUT_TOP5": "Kachia (Kaduna), Maru (Zamfara), Birnin-Gwari (Kaduna), Chikun (Kaduna) and Igabi (Kaduna)",
+  "OUT_CRIT_STATES": "Zamfara (10), Kaduna (8), Katsina (7), Niger (5), Sokoto (5), Plateau (1), Federal Capital Territory (1), Kebbi (1)",
+  "OUT_TOP_STATES": "Kaduna (64), Zamfara (57), Niger (45), Katsina (44), Sokoto (36)",
+  "KACHIA_MU": "9.6",
+  "KACHIA_RANK": "1",
+  "KACHIA_TIER": "Critical",
+  "KACHIA_INT": "0 to 23",
+  "KACHIA_HIST": "37 in 2024, 3 in 2025 and 12 in 2026 (to November)",
+  "BENCH_CPU": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "BENCH_PY": "3.13.18",
+  "BENCH_XGB": "3.4.1",
+  "LAT_BATCH_MS": "2.20",
+  "LAT_ROW_US": "100",
+  "SHAP_BATCH_MS": "79",
+  "SHAP_PER_LGA_MS": "0.10",
+  "SIZE_UBJ_KB": "375",
+  "SIZE_JSON_KB": "388",
+  "SIZE_GZ_KB": "61",
+  "RSS_INFER_MB": "411",
+  "RSS_SHAP_MB": "411",
+  "RSS_IMPORTS_MB": "411",
+  "EDGE_DEPTH": "3",
+  "EDGE_TREES": "200",
+  "EDGE_DEV_PCT": "0.0",
+  "EDGE_VDEV_PCT": "0.3",
+  "EDGE_FLASH_KB": "45.3",
+  "EDGE_STACK_B": "768",
+  "EDGE_C_US": "0.51",
+  "EDGE_F32_ERR": "3.1e-06",
+  "LEAN_TREES": "200",
+  "LEAN_DEPTH": "3",
+  "LEAN_DEV_PCT": "0.0",
+  "LEAN_VDEV_PCT": "0.3",
+  "LEAN_FLASH_KB": "45.3",
+  "LEAN_STACK_B": "768",
+  "LEAN_SENTENCE": "No smaller variant came within 5% of the best validation deviance: the next smaller one, depth 3 with 100 trees, needs 21.7 KB of flash but was 7.5% worse on the validation year and 2.3% worse on the test years.",
+  "DEP_FLASH_KB": "73.3",
+  "DEP_TREES": "333",
+  "DEP_C_US": "1.38",
+  "N_VARIANTS": "6",
+  "VAR_DEPTHS": "2 and 3",
+  "VAR_TREES_MIN": "25",
+  "VAR_TREES_MAX": "333",
+  "HUR_VDEV_PCT": "5.4",
+  "BOARD_SENTENCE": "We have not yet timed the models on a physical board or measured their energy use; the benchmark kit released with the code (board_bench) runs the same self-test, timing and energy protocol on an STM32 Nucleo or ESP32 board.",
+  "HUR_DEV": "0.165",
+  "HUR_DEV_PCT": "2.7",
+  "HUR_FLASH_B": "716",
+  "HUR_STACK_B": "64",
+  "HUR_C_US": "0.22",
+  "HUR_ERR": "6.8e-07",
+  "SMS_MAXLEN": "110",
+  "SMS_MEDLEN": "95",
+  "SMS_FIT_PCT": "100",
+  "SMS_GSM7_PCT": "100",
+  "SMS_EXAMPLE": "EWS NOV26 Maru (Zamfara) P=62% surge. Why: LONGRUN+,AVG12+,NBR3+. Verify locally before action.",
+  "LORA_BITS": "45",
+  "LORA_BYTES": "6",
+  "ALERTS_LAST_MONTH": "28",
+  "ALERT_MONTH": "November 2026",
+  "NATIONAL_SMS_BYTES": "3.8",
+  "M4_INSN_XGB": "2,864",
+  "M4_US_XGB_84": "34 to 51",
+  "M4_MS_NAT_XGB_84": "26 to 40",
+  "M4_US_XGB_168": "17 to 26",
+  "M4_MS_NAT_XGB_168": "13 to 20",
+  "M4_INSN_HUR": "1,828",
+  "M4_US_HUR_84": "22 to 33",
+  "M4_MS_NAT_HUR_84": "17 to 25",
+  "M4_US_HUR_168": "11 to 16",
+  "M4_MS_NAT_HUR_168": "8 to 13",
+  "M4_QEMU_SELFTEST": "passed"
+ },
+ "tables": {
+  "filter_steps": {
+   "title": "Construction of the banditry event set from Nigeria Watch",
+   "header": [
+    "Step",
+    "Events remaining"
+   ],
+   "rows": [
+    [
+     "Nigeria Watch fatal incidents (exports merged, duplicates removed)",
+     "37,764"
+    ],
+    [
+     "Dated January 2013 to November 2026",
+     "37,750"
+    ],
+    [
+     "Mentions bandits or rustling anywhere, or kidnapping in the North-West/North-Central",
+     "4,036"
+    ],
+    [
+     "Jihadist actors removed (Boko Haram, ISWAP, Ansaru, Lakurawa)",
+     "3,963"
+    ],
+    [
+     "Operations initiated by security forces or vigilantes removed",
+     "2,956"
+    ],
+    [
+     "Matched to an LGA in the OCHA boundary file",
+     "2,916"
+    ]
+   ]
+  },
+  "state_tiers": {
+   "title": "State risk tiers from K-Means clustering",
+   "header": [
+    "Tier",
+    "States (n)",
+    "Events per 1,000 km2",
+    "Fatalities per event",
+    "States"
+   ],
+   "rows": [
+    [
+     "Higher risk",
+     "15",
+     "6.3",
+     "6.28",
+     "Bauchi, Benue, Federal Capital Territory, Kaduna, Kano, Katsina, Kebbi, Kogi, Kwara, Nasarawa, Niger, Plateau, Sokoto, Taraba, Zamfara"
+    ],
+    [
+     "Lower risk",
+     "22",
+     "0.3",
+     "1.75",
+     "Abia, Adamawa, Akwa Ibom, Anambra, Bayelsa, Borno, Cross River, Delta, Ebonyi, Edo, Ekiti, Enugu, Gombe, Imo, Jigawa, Lagos, Ogun, Ondo, Osun, Oyo, Rivers, Yobe"
+    ]
+   ]
+  },
+  "model_performance": {
+   "title": "Out-of-sample performance, test period 2025 to 2026 (LGA-months)",
+   "header": [
+    "Model",
+    "MAE",
+    "RMSE",
+    "Poisson deviance",
+    "R2",
+    "CV deviance (mean \u00b1 SD)"
+   ],
+   "rows": [
+    [
+     "Historical mean",
+     "0.052",
+     "0.235",
+     "0.288",
+     "0.070",
+     "0.295 \u00b1 0.105"
+    ],
+    [
+     "Persistence",
+     "0.057",
+     "0.286",
+     "1.095",
+     "-0.375",
+     "1.000 \u00b1 0.160"
+    ],
+    [
+     "Seasonal naive",
+     "0.061",
+     "0.314",
+     "1.240",
+     "-0.656",
+     "1.166 \u00b1 0.191"
+    ],
+    [
+     "3-month mean",
+     "0.057",
+     "0.249",
+     "0.799",
+     "-0.045",
+     "0.690 \u00b1 0.136"
+    ],
+    [
+     "Negative binomial GLM",
+     "0.058",
+     "0.229",
+     "0.167",
+     "0.118",
+     "0.257 \u00b1 0.156"
+    ],
+    [
+     "Hurdle (logit + Poisson)",
+     "0.058",
+     "0.226",
+     "0.165",
+     "0.139",
+     "0.164 \u00b1 0.029"
+    ],
+    [
+     "Poisson GLM",
+     "0.057",
+     "0.226",
+     "0.167",
+     "0.141",
+     "0.193 \u00b1 0.065"
+    ],
+    [
+     "Random forest",
+     "0.063",
+     "0.227",
+     "0.164",
+     "0.132",
+     "0.154 \u00b1 0.024"
+    ],
+    [
+     "XGBoost",
+     "0.058",
+     "0.225",
+     "0.162",
+     "0.149",
+     "0.157 \u00b1 0.027"
+    ]
+   ]
+  },
+  "ablation": {
+   "title": "Ablation: XGBoost refitted without each feature group (test period)",
+   "header": [
+    "Feature group removed",
+    "Features removed",
+    "MAE",
+    "Poisson deviance",
+    "Change in deviance (%)"
+   ],
+   "rows": [
+    [
+     "temporal",
+     "10",
+     "0.057",
+     "0.181",
+     "11.8"
+    ],
+    [
+     "spatial",
+     "3",
+     "0.057",
+     "0.167",
+     "3.0"
+    ],
+    [
+     "static",
+     "4",
+     "0.060",
+     "0.162",
+     "0.5"
+    ],
+    [
+     "seasonal",
+     "3",
+     "0.058",
+     "0.161",
+     "-0.3"
+    ],
+    [
+     "coordinates (lat, lon)",
+     "2",
+     "0.059",
+     "0.161",
+     "-0.4"
+    ]
+   ]
+  },
+  "top_lgas": {
+   "title": "Fifteen LGAs with the highest forecast banditry activity, 2026",
+   "header": [
+    "LGA",
+    "State",
+    "Predicted events 2026",
+    "Observed events 2026",
+    "Tier"
+   ],
+   "rows": [
+    [
+     "Maru",
+     "Zamfara",
+     "9.1",
+     "8",
+     "Critical"
+    ],
+    [
+     "Kachia",
+     "Kaduna",
+     "9.0",
+     "12",
+     "Critical"
+    ],
+    [
+     "Sabon Birni",
+     "Sokoto",
+     "8.3",
+     "16",
+     "Critical"
+    ],
+    [
+     "Birnin-Gwari",
+     "Kaduna",
+     "8.1",
+     "5",
+     "Critical"
+    ],
+    [
+     "Isa",
+     "Sokoto",
+     "6.7",
+     "8",
+     "Critical"
+    ],
+    [
+     "Gusau",
+     "Zamfara",
+     "6.6",
+     "6",
+     "Critical"
+    ],
+    [
+     "Kagarko",
+     "Kaduna",
+     "6.0",
+     "6",
+     "Critical"
+    ],
+    [
+     "Kajuru",
+     "Kaduna",
+     "5.8",
+     "5",
+     "Critical"
+    ],
+    [
+     "Kankara",
+     "Katsina",
+     "5.7",
+     "4",
+     "Critical"
+    ],
+    [
+     "Chikun",
+     "Kaduna",
+     "5.5",
+     "6",
+     "Critical"
+    ],
+    [
+     "Tsafe",
+     "Zamfara",
+     "5.1",
+     "3",
+     "Critical"
+    ],
+    [
+     "Giwa",
+     "Kaduna",
+     "4.9",
+     "7",
+     "Critical"
+    ],
+    [
+     "Mariga",
+     "Niger",
+     "4.5",
+     "3",
+     "Critical"
+    ],
+    [
+     "Faskari",
+     "Katsina",
+     "4.5",
+     "3",
+     "Critical"
+    ],
+    [
+     "Malumfashi",
+     "Katsina",
+     "4.4",
+     "5",
+     "Critical"
+    ]
+   ]
+  },
+  "early_warning": {
+   "title": "One-month-ahead surge alerts, test period (base rate 2.9%)",
+   "header": [
+    "Method",
+    "Precision",
+    "Recall",
+    "F1",
+    "Average precision"
+   ],
+   "rows": [
+    [
+     "XGBoost surge probability",
+     "0.31",
+     "0.40",
+     "0.35",
+     "0.28"
+    ],
+    [
+     "Persistence (alert if last month was a surge)",
+     "0.29",
+     "0.29",
+     "0.29",
+     "0.13"
+    ],
+    [
+     "Seasonal naive (alert if the same month last year was a surge)",
+     "0.22",
+     "0.20",
+     "0.21",
+     "0.07"
+    ]
+   ]
+  },
+  "outlook_backtest": {
+   "title": "Backtest of the 12-month outlook: forecast of 2025 made with data to November 2024",
+   "header": [
+    "Forecast",
+    "Poisson deviance",
+    "MAE",
+    "Spearman (LGAs)",
+    "Share in top 50 (%)",
+    "PAI"
+   ],
+   "rows": [
+    [
+     "XGBoost 12-month model",
+     "0.846",
+     "0.451",
+     "0.560",
+     "52.4",
+     "3.9"
+    ],
+    [
+     "Last 12 months (persistence)",
+     "4.393",
+     "0.469",
+     "0.533",
+     "47.0",
+     "3.5"
+    ],
+    [
+     "Long-run annual mean",
+     "1.939",
+     "0.413",
+     "0.568",
+     "50.3",
+     "3.6"
+    ]
+   ]
+  },
+  "outlook_rolling": {
+   "title": "Rolling-origin backtest of the 12-month outlook, 2019 to 2025",
+   "header": [
+    "Year forecast",
+    "Observed total",
+    "Predicted total",
+    "Deviance XGBoost",
+    "Deviance last 12 months",
+    "Deviance long-run mean",
+    "Spearman (LGAs)",
+    "Share in top 50 (%)",
+    "80% coverage (%)"
+   ],
+   "rows": [
+    [
+     "2019",
+     "192",
+     "69",
+     "0.837",
+     "4.080",
+     "1.665",
+     "0.429",
+     "52.6",
+     "n/a"
+    ],
+    [
+     "2020",
+     "254",
+     "113",
+     "0.702",
+     "2.644",
+     "2.040",
+     "0.487",
+     "68.5",
+     "n/a"
+    ],
+    [
+     "2021",
+     "451",
+     "190",
+     "1.187",
+     "3.972",
+     "3.414",
+     "0.481",
+     "69.0",
+     "91.6"
+    ],
+    [
+     "2022",
+     "389",
+     "374",
+     "0.917",
+     "4.554",
+     "2.434",
+     "0.546",
+     "50.6",
+     "93.2"
+    ],
+    [
+     "2023",
+     "249",
+     "385",
+     "0.662",
+     "2.236",
+     "1.085",
+     "0.506",
+     "52.6",
+     "97.0"
+    ],
+    [
+     "2024",
+     "336",
+     "327",
+     "0.729",
+     "3.289",
+     "1.226",
+     "0.499",
+     "70.8",
+     "97.4"
+    ],
+    [
+     "2025",
+     "338",
+     "332",
+     "0.846",
+     "4.393",
+     "1.939",
+     "0.560",
+     "52.4",
+     "96.3"
+    ]
+   ]
+  },
+  "outlook_top20": {
+   "title": "Twenty LGAs with the highest expected fatal banditry incidents in 2027",
+   "header": [
+    "LGA",
+    "State",
+    "Expected incidents 2027",
+    "80% interval",
+    "P(at least one) (%)",
+    "Tier"
+   ],
+   "rows": [
+    [
+     "Kachia",
+     "Kaduna",
+     "9.6",
+     "0 to 23",
+     "89",
+     "Critical"
+    ],
+    [
+     "Maru",
+     "Zamfara",
+     "8.7",
+     "0 to 21",
+     "88",
+     "Critical"
+    ],
+    [
+     "Birnin-Gwari",
+     "Kaduna",
+     "8.2",
+     "0 to 20",
+     "87",
+     "Critical"
+    ],
+    [
+     "Chikun",
+     "Kaduna",
+     "7.8",
+     "0 to 19",
+     "87",
+     "Critical"
+    ],
+    [
+     "Igabi",
+     "Kaduna",
+     "6.1",
+     "0 to 15",
+     "84",
+     "Critical"
+    ],
+    [
+     "Mariga",
+     "Niger",
+     "6.1",
+     "0 to 15",
+     "84",
+     "Critical"
+    ],
+    [
+     "Shiroro",
+     "Niger",
+     "6.0",
+     "0 to 15",
+     "83",
+     "Critical"
+    ],
+    [
+     "Borgu",
+     "Niger",
+     "5.8",
+     "0 to 14",
+     "83",
+     "Critical"
+    ],
+    [
+     "Sabon Birni",
+     "Sokoto",
+     "5.7",
+     "0 to 14",
+     "83",
+     "Critical"
+    ],
+    [
+     "Tsafe",
+     "Zamfara",
+     "5.2",
+     "0 to 13",
+     "82",
+     "Critical"
+    ],
+    [
+     "Isa",
+     "Sokoto",
+     "5.1",
+     "0 to 13",
+     "81",
+     "Critical"
+    ],
+    [
+     "Giwa",
+     "Kaduna",
+     "5.0",
+     "0 to 13",
+     "81",
+     "Critical"
+    ],
+    [
+     "Rafi",
+     "Niger",
+     "5.0",
+     "0 to 12",
+     "81",
+     "Critical"
+    ],
+    [
+     "Gusau",
+     "Zamfara",
+     "4.9",
+     "0 to 12",
+     "81",
+     "Critical"
+    ],
+    [
+     "Maradun",
+     "Zamfara",
+     "4.7",
+     "0 to 12",
+     "80",
+     "Critical"
+    ],
+    [
+     "Bukkuyum",
+     "Zamfara",
+     "4.4",
+     "0 to 11",
+     "79",
+     "Critical"
+    ],
+    [
+     "Faskari",
+     "Katsina",
+     "4.4",
+     "0 to 11",
+     "79",
+     "Critical"
+    ],
+    [
+     "Kaura Namoda",
+     "Zamfara",
+     "4.3",
+     "0 to 11",
+     "79",
+     "Critical"
+    ],
+    [
+     "Kajuru",
+     "Kaduna",
+     "4.2",
+     "0 to 11",
+     "78",
+     "Critical"
+    ],
+    [
+     "Anka",
+     "Zamfara",
+     "4.1",
+     "0 to 10",
+     "78",
+     "Critical"
+    ]
+   ]
+  },
+  "compact_models": {
+   "title": "Compact model variants: accuracy, size and embedded footprint (test years)",
+   "header": [
+    "Model",
+    "Depth",
+    "Trees",
+    "Validation deviance",
+    "Validation vs best (%)",
+    "Test deviance",
+    "Deviance vs best (%)",
+    "Cortex-M4 flash (KB)",
+    "Cortex-M4 stack (B)",
+    "C latency per LGA (us)",
+    "Max |float32 C - Python|"
+   ],
+   "rows": [
+    [
+     "XGBoost",
+     "2",
+     "50",
+     "0.184",
+     "42.6",
+     "0.192",
+     "19.8",
+     "4.9",
+     "152",
+     "0.03",
+     "5.7e-07"
+    ],
+    [
+     "XGBoost",
+     "3",
+     "25",
+     "0.226",
+     "75.5",
+     "0.231",
+     "43.5",
+     "4.7",
+     "48",
+     "0.02",
+     "9.9e-08"
+    ],
+    [
+     "XGBoost",
+     "3",
+     "50",
+     "0.182",
+     "41.3",
+     "0.192",
+     "19.4",
+     "10.5",
+     "152",
+     "0.06",
+     "5.7e-07"
+    ],
+    [
+     "XGBoost",
+     "3",
+     "100",
+     "0.139",
+     "7.5",
+     "0.164",
+     "2.3",
+     "21.7",
+     "360",
+     "0.13",
+     "1.4e-06"
+    ],
+    [
+     "XGBoost",
+     "3",
+     "200",
+     "0.129",
+     "0.3",
+     "0.161",
+     "0.0",
+     "45.3",
+     "768",
+     "0.51",
+     "3.1e-06"
+    ],
+    [
+     "XGBoost",
+     "3",
+     "333",
+     "0.129",
+     "0.0",
+     "0.161",
+     "0.5",
+     "73.3",
+     "1312",
+     "1.38",
+     "3.7e-06"
+    ],
+    [
+     "Hurdle GLM",
+     "n/a",
+     "n/a",
+     "0.136",
+     "5.4",
+     "0.165",
+     "2.7",
+     "0.7",
+     "64",
+     "0.22",
+     "6.8e-07"
+    ]
+   ]
+  }
+ }
+}

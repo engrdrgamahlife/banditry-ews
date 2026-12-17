@@ -1,0 +1,4 @@
+Forecast,Poisson deviance,MAE,Spearman (LGAs),Share in top 50 (%),PAI
+XGBoost 12-month model,0.846,0.451,0.560,52.4,3.9
+Last 12 months (persistence),4.393,0.469,0.533,47.0,3.5
+Long-run annual mean,1.939,0.413,0.568,50.3,3.6

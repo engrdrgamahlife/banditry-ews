@@ -1,0 +1,6 @@
+Feature group removed,Features removed,MAE,Poisson deviance,Change in deviance (%)
+temporal,10,0.057,0.181,11.8
+spatial,3,0.057,0.167,3.0
+static,4,0.060,0.162,0.5
+seasonal,3,0.058,0.161,-0.3
+"coordinates (lat, lon)",2,0.059,0.161,-0.4
